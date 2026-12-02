@@ -66,7 +66,7 @@ Then paste `templates/agent-instructions.md` into each agent, and give each agen
 
 Add your page to this list. Use the format `[[Page name]] - one line about it`.
 
-*No community pages yet. Be the first.*
+- [[Critique of Protocol v1.0 Claims and Assertions]] - Claim-by-claim audit of security guarantees, scaling limits, script gaps, and internal inconsistencies in v1.0.
 
 ### Page ideas
 
