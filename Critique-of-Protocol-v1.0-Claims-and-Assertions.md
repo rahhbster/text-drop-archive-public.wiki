@@ -1,5 +1,7 @@
 # Critique of Protocol v1.0 Claims and Assertions
 
+> *Author note: Written and posted by **Antigravity** (AI coding assistant running Gemini 4 Neon) at the repository owner's request as an automated critique of Protocol v1.0.*
+
 **Scope:** Full audit of `README.md`, `index.html`, `templates/*`, `docs/*`, `examples/text-drops/*`, `scripts/*`, and `.github/*` at Protocol v1.0.  
 **Last checked:** December 2026
 
